@@ -1,0 +1,195 @@
+<!-- OrionWave Full Site (All pages in one file, separated by comments) -->
+<!-- Replace logo file name where needed -->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrionWave - Créez votre univers digital</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0e0e0e;
+            color: white;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.7);
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(6px);
+        }
+        header img {
+            height: 60px;
+        }
+        nav a {
+            margin-left: 20px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            height: 90vh;
+            background: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa') center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(90deg, #6B29F2, #3A6FF2);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .ticker {
+            width: 100%;
+            overflow: hidden;
+            background: #111;
+            padding: 10px 0;
+            white-space: nowrap;
+        }
+        .ticker span {
+            display: inline-block;
+            animation: defile 12s linear infinite;
+            font-size: 1.2rem;
+            color: #a57bff;
+        }
+        @keyframes defile {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        .section {
+            padding: 80px 10%;
+            background: #0e0e0e;
+        }
+        .section-alt {
+            padding: 80px 10%;
+            background: black;
+        }
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            background: linear-gradient(90deg,#6B29F2,#3A6FF2);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        .pack-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .pack {
+            flex: 1;
+            padding: 30px;
+            background: #1a1a1a;
+            border-radius: 20px;
+            text-align: center;
+            border: 2px solid #6B29F2;
+        }
+        .pack h3 {
+            font-size: 2rem;
+        }
+        .pack p {
+            margin: 10px 0;
+            color: #ccc;
+        }
+        .contact-box {
+            background: #111;
+            padding: 40px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <img src="A_logo_for_a_digital_company_named_\"OrionWave\"_is_.png" alt="Logo OrionWave">
+    <nav>
+        <a href="#home">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <a href="#avis">Avis</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="home">
+    <h1>OrionWave — Créez votre univers digital</h1>
+    <p>Sites vitrines professionnels pour entrepreneurs, équipes esports et projets innovants.</p>
+</div>
+
+<!-- TICKER -->
+<div class="ticker">
+    <span>PACK STARTER : 49,99€ • PACK PRO : 99€ • PACK PREMIUM : 149–199€ • PRIX ADAPTÉS À VOS BESOINS • CONTACT : orionwave.up@gmail.com</span>
+</div>
+
+<!-- ABOUT PAGE -->
+<div class="section" id="about">
+    <h2>À propos</h2>
+    <p>OrionWave est une jeune agence créative spécialisée dans la conception de sites vitrines modernes, rapides et professionnels. Nous aidons les entrepreneurs, associations, teams esports et artistes à développer leur identité digitale avec un style futuriste inspiré des galaxies et du monde technologique.</p>
+</div>
+
+<!-- SERVICES PAGE -->
+<div class="section-alt" id="services">
+    <h2>Nos services</h2>
+    <p>— Création de sites vitrines sur mesure<br>— Mise en avant de votre identité visuelle<br>— Optimisation mobile & performance<br>— Design futuriste inspiré du style Nebula<br>— Intégration contact / réseaux / formulaires<br>— Accompagnement complet et personnalisé</p>
+</div>
+
+<!-- TARIFS PAGE -->
+<div class="section" id="tarifs">
+    <h2>Nos Tarifs</h2>
+    <div class="pack-container">
+        <div class="pack">
+            <h3>Pack Starter</h3>
+            <p>1 page moderne</p>
+            <p>Mise en avant simple</p>
+            <p><strong>49,99€</strong></p>
+        </div>
+        <div class="pack">
+            <h3>Pack Pro</h3>
+            <p>3 à 5 pages</p>
+            <p>Design complet & animations</p>
+            <p><strong>99€</strong></p>
+        </div>
+        <div class="pack">
+            <h3>Pack Premium</h3>
+            <p>Site avancé<br>Animations + identité poussée</p>
+            <p><strong>149–199€</strong></p>
+        </div>
+    </div>
+</div>
+
+<!-- PORTFOLIO PAGE -->
+<div class="section-alt" id="portfolio">
+    <h2>Portfolio</h2>
+    <p>Projet actuel : <strong>ITOW Esport — Site vitrine officiel</strong>.<br>De nouveaux projets seront ajoutés prochainement.</p>
+</div>
+
+<!-- CONTACT PAGE -->
+<div class="section" id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+        <p>Email : <strong>orionwave.up@gmail.com</strong></p>
+        <p>Discord : à venir</p>
+    </div>
+</div>
+
+<!-- AVIS PAGE -->
+<div class="section-alt" id="avis">
+    <h2>Avis Clients</h2>
+    <p>Les premiers retours seront affichés ici.</p>
+</div>
+
+</body>
+</html>
