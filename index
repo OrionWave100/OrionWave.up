@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+font-size: 1.2rem;
+color: #a57bff;
+}
+@keyframes defile {
+0% { transform: translateX(100%); }
+100% { transform: translateX(-100%); }
+}
+.section {
+padding: 80px 10%;
+background: #0e0e0e;
+}
+.section-alt {
+padding: 80px 10%;
+background: black;
+}
+h2 {
+font-size: 2.5rem;
+margin-bottom: 40px;
+background: linear-gradient(90deg,#6B29F2,#3A6FF2);
+-webkit-background-clip: text;
+color: transparent;
+}
+.pack-container {
+display: flex;
+justify-content: space-between;
+gap: 20px;
+}
+.pack {
+flex: 1;
+padding: 30px;
+background: #1a1a1a;
+border-radius: 20px;
+text-align: center;
+border: 2px solid #6B29F2;
+}
+.pack h3 {
+font-size: 2rem;
+}
+.pack p {
+margin: 10px 0;
+color: #ccc;
+}
+.contact-box {
+background: #111;
+padding: 40px;
+border-radius: 20px;
+}
+</style>
+</head>
+<body>
